@@ -1,0 +1,120 @@
+<!doctype html>
+
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Payment — DANA / GOPAY / OVO / QRIS</title>
+  <meta name="description" content="Halaman pembayaran cepat: DANA, GOPAY, OVO, dan QRIS. Salin nomor, unduh QR berkualitas tinggi, atau tampilkan instruksi pembayaran." />
+  <style>
+    :root{
+      --accent:#06b6d4;
+      --muted:#d1d5db;
+      --radius:16px;
+      --shadow: 0 10px 30px rgba(0,0,0,0.6);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }html,body{height:100%;}
+body{
+  margin:0;
+  background: url('uploaded-image.jpg') center/cover no-repeat fixed;
+  color: #f9fafb;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:32px;
+  box-sizing:border-box;
+}
+
+.container{
+  width:980px;
+  max-width:100%;
+  display:grid;
+  grid-template-columns: 1fr 420px;
+  gap:28px;
+}
+
+.card{
+  background: rgba(0,0,0,0.55);
+  border-radius:var(--radius);
+  padding:22px;
+  box-shadow:var(--shadow);
+  backdrop-filter: blur(10px) saturate(120%);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+header h1{margin:0;font-size:20px;letter-spacing:0.2px;}
+header p{margin:6px 0 0;color:var(--muted);font-size:13px}
+
+.methods{display:flex;flex-direction:column;gap:12px;margin-top:18px}
+.method{
+  display:flex;align-items:center;gap:14px;padding:14px;border-radius:12px;background:rgba(255,255,255,0.08);transition:transform 260ms, box-shadow 260ms;
+  border:1px solid rgba(255,255,255,0.1);
+}
+.method:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,0.6)}
+
+.logo{
+  min-width:56px;height:56px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;color:#111827;background:#f9fafb;
+  box-shadow:0 6px 18px rgba(0,0,0,0.45);
+}
+
+.meta{flex:1}
+.meta .title{font-weight:600;font-size:15px}
+.meta .desc{font-size:13px;color:var(--muted);margin-top:4px}
+
+.actions{display:flex;gap:8px}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="card">
+      <header>
+        <h1>Bayar Sekarang — Pilih Metode</h1>
+        <p>Pilih DANA, GOPAY, OVO, atau pindai QRIS. Nomor dan QR sudah disiapkan.</p>
+      </header><div class="methods" role="list">
+    <div class="method" role="listitem">
+      <div class="logo">DANA</div>
+      <div class="meta">
+        <div class="title">DANA</div>
+        <div class="desc">Nomor: <strong>081290852613</strong></div>
+      </div>
+    </div>
+    <div class="method" role="listitem">
+      <div class="logo">GOPAY</div>
+      <div class="meta">
+        <div class="title">GOPAY</div>
+        <div class="desc">Nomor: <strong>082313805886</strong></div>
+      </div>
+    </div>
+    <div class="method" role="listitem">
+      <div class="logo">OVO</div>
+      <div class="meta">
+        <div class="title">OVO</div>
+        <div class="desc">Nomor: <strong>081290852613</strong></div>
+      </div>
+    </div>
+    <div class="method" role="listitem">
+      <div class="logo">QRIS</div>
+      <div class="meta">
+        <div class="title">QRIS (Pindai)</div>
+        <div class="desc">Pindai QR untuk pembayaran instan.</div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    Pastikan jumlah transfer sesuai. Simpan bukti pembayaran dan kirim ke penjual.
+  </footer>
+</section>
+
+<aside class="card">
+  <h2>QRIS — Pindai untuk bayar</h2>
+  <img src="link_foto" alt="QRIS" style="width:100%;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,0.6)" />
+</aside>
+
+  </div>
+</body>
+</html>
+©ByRapzoffc
